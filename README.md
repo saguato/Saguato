@@ -1,4 +1,12 @@
-## Hi there 👋
+# Hi, I’m Ilaria
+
+I just finished my Bachelor’s in Computer Science at Leipzig University and I’m now using the skills I learned to build my own small projects.
+
+## What I’m working on
+- Reading Analysis: explore my reading data over the last 3 years
+- What should I cook tonight?: create a small website to help me decide what to cook 
+
+I still have a lot to learn and I want to build up my skills before starting my Master’s degree.
 
 <!--
 **saguato/Saguato** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
